@@ -33,6 +33,8 @@ I fine-tuned an open-source text-to-speech model with LoRA on **2,078** Sudanese
 | Before | 60% | 30% | 0% |
 | After | **100%** | **100%** | **100%** |
 
+<sub>Benchmark of 25 runs per model: 10 short, 10 medium and 5 long phrases. Stopping on time is not the same as sounding right, which is why listening tests came next.</sub>
+
 Automatic speech scores turned out to be unreliable for Sudanese Arabic (Whisper treats the dialect as errors), so I judged the models with **blind listening tests**. The voice is still in testing.
 
 ### Measuring data before trusting it
@@ -55,7 +57,5 @@ JavaScript · Cloudflare Workers · D1 (SQL) · Claude API · Python · PyTorch 
 I'm the only engineer. I use Claude Code and Codex to move faster, and I review every change, add tests, and write down how I'll judge each experiment before I run it.
 
 ---
-
-*The code is private while the product is in development. I'm happy to walk through any part of it on a call.*
 
 **Leena Abdelrahman** · [LinkedIn](https://www.linkedin.com/in/Leena-Abdelrahman11) · [GitHub](https://github.com/leeabd123)
