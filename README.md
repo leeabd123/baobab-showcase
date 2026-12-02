@@ -6,10 +6,6 @@ I'm a heritage speaker myself, so I'm also Baobab's first user. I'm building it 
 
 **[▶ Watch the demo video](https://drive.google.com/file/d/1_w9KFT6Na9Jiut23eB84nUCBxcyCTxvm/view)** · **[Website](https://baobab.leeabd123.workers.dev/)** · **[Product demo](https://fictional-palm-tree.leeabd123.workers.dev/)** (login available on request)
 
-<!-- TODO: add a demo GIF and screenshots to media/, then uncomment:
-![Baobab demo](media/demo.gif)
--->
-
 ---
 
 ## What it does
